@@ -1,5 +1,4 @@
 README — Netflix Trending Predictor
-CS 210 | Riyana Chaudhary
 
 HOW TO RUN
 Pull the GitHub repository linked in the final report.
